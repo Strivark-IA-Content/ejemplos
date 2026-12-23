@@ -7,7 +7,7 @@ Una IA lee el cambio y comenta lo que parece un error. La decisión final es tuy
 1. Entra a tu proyecto en la terminal y escribe `claude`.
 2. Escribe `/install-github-app`.
 3. Sigue la guía: instala la app, marca el flujo de revisión y elige tu plan de Claude o una llave de API.
-4. Une el pull request que te deja listo.
+4. Crea y une el pull request que te deja listo. Al unirlo, la revisión queda encendida.
 
 Necesitas ser administrador del repositorio y tener [GitHub CLI](https://cli.github.com) con tu sesión iniciada.
 
